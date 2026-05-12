@@ -1,0 +1,22 @@
+{
+  "app_name": "Task3 Framework",
+  "host": "127.0.0.1",
+  "port": 5001,
+  "debug": false,
+  "mode": "development",
+  "rate_limits": {
+    "default": 30,
+    "/api/items": 60,
+    "/api/items/create": 3,
+    "/api/items/delete": 1
+  },
+  "trusted_origins": [
+    "http://localhost:5001",
+    "http://127.0.0.1:5001"
+  ],
+  "security_headers": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "X-XSS-Protection": "1; mode=block"
+  }
+}
